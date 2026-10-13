@@ -1,6 +1,12 @@
 # Sliding Key — `key_2040_001()`
 
-\n![Model Under Development](images/model-under-development.png)
+<!-- EU2040 GALLERY START -->
+| | |
+|:---:|:---:|
+| **Isometric**<br><img src="images/common/isometric-pending.png" width="300" alt="Isometric: rendering pending Revision 1"> | **Cross-section / End**<br><img src="images/common/end-pending.png" width="300" alt="Cross-section / End: rendering pending Revision 1"> |
+| **Top / Side**<br><img src="images/common/topside-pending.png" width="300" alt="Top / Side: rendering pending Revision 1"> | **Animation**<br><img src="images/common/animation-pending.png" width="300" alt="Animation: rendering pending Revision 1"> |
+<!-- EU2040 GALLERY END -->
+
 
 **Status:** Experimental; published nominal CAD-based design. Not load-qualified.
 
