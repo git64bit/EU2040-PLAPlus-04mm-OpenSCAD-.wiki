@@ -31,3 +31,7 @@ These modules are **experimental**. The sliding key page documents the uncalibra
 Single-maintainer repository. Contributions and pull requests are not accepted. Forking is permitted under the repository's LICENSE. Printer-specific calibration is not part of the public model definitions.
 
 [Examples](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/tree/main/examples/) · [Library entry point](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/EU2040.scad) · [Main README](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/README.md)
+
+## Project maintenance
+
+EU2040 source code and documentation are developed and maintained with AI assistance. Copyright is held by the repository owner.
