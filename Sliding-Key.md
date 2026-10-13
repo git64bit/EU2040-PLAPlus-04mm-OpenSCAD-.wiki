@@ -40,6 +40,6 @@ Z follows the length of the metal slot; the key cross-section lies in XY. The bl
 
 ## Source and example
 
-[`keys/sliding.scad`](../../keys/sliding.scad) · [`examples/key_sample.scad`](../../examples/key_sample.scad)
+[`keys/sliding.scad`](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/keys/sliding.scad) · [`examples/key_sample.scad`](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/examples/key_sample.scad)
 
 Documentation is based on source geometry; verified rendered screenshots have not yet been published in this page.

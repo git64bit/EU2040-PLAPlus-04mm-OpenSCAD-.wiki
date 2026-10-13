@@ -19,8 +19,8 @@ Use **F5** to preview or **F6** to render the selected module. Importing the lib
 
 | Module | Purpose | Details |
 |---|---|---|
-| [`key_2040_001(cut_len)`](Sliding-Key.md) | Nominal CAD-based sliding key; seven blind holes | [Source](../../keys/sliding.scad) |
-| [`transition_2040_001(cut_len)`](Six-Slot-Transition.md) | Full-outline 20 × 40 mm short junction, six slots with lead-ins on both axial faces | [Source](../../profiles/transition_2040.scad) |
+| [`key_2040_001(cut_len)`](Sliding-Key.md) | Nominal CAD-based sliding key; seven blind holes | [Source](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/keys/sliding.scad) |
+| [`transition_2040_001(cut_len)`](Six-Slot-Transition.md) | Full-outline 20 × 40 mm short junction, six slots with lead-ins on both axial faces | [Source](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/profiles/transition_2040.scad) |
 
 ## Validation
 
@@ -30,4 +30,4 @@ These modules are **experimental**. The sliding key page documents the uncalibra
 
 Single-maintainer repository. Contributions and pull requests are not accepted. Forking is permitted under the repository's LICENSE. Printer-specific calibration is not part of the public model definitions.
 
-[Examples](../../examples/) · [Library entry point](../../EU2040.scad) · [Main README](../../README.md)
+[Examples](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/tree/main/examples/) · [Library entry point](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/EU2040.scad) · [Main README](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/README.md)

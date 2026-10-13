@@ -31,6 +31,6 @@ Use a short specimen between two real aluminum extrusions. Verify dimensions, al
 
 ## Source and example
 
-[`profiles/transition_2040.scad`](../../profiles/transition_2040.scad) · [`examples/transition_sample.scad`](../../examples/transition_sample.scad)
+[`profiles/transition_2040.scad`](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/profiles/transition_2040.scad) · [`examples/transition_sample.scad`](https://github.com/git64bit/EU2040-PLAPlus-04mm-OpenSCAD-/blob/main/examples/transition_sample.scad)
 
 Documentation is based on source geometry; verified rendered screenshots have not yet been published in this page.
