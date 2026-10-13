@@ -1,5 +1,7 @@
 # Sliding Key — `key_2040_001()`
 
+\n![Model Under Development](images/model-under-development.png)
+
 **Status:** Experimental; published nominal CAD-based design. Not load-qualified.
 
 ## Invocation

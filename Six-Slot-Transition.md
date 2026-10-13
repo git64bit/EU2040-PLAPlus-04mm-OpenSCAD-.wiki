@@ -1,5 +1,6 @@
 # Six-Slot Transition — `transition_2040_001()`
 
+![Model Under Development](images/model-under-development.png)
 **Status:** Experimental, pending physical fit and junction testing.
 
 ## Invocation
